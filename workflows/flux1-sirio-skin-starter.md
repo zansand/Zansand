@@ -14,11 +14,12 @@ If your files have different names, pick yours in each loader node — the wirin
 
 ## Settings baked in
 
-- LoRA strength: **0.7** to start. No trigger word or recommended strength was stored in the LoRA file, so run the same seed at 0.4 / 0.6 / 0.8 / 1.0 and keep the strength with real texture but no waxiness.
+- Trigger word: **ZANTAVIOUS** — keep it at the start of the prompt
+- LoRA strength: **0.7** to start. No recommended strength was stored in the LoRA file, so run the same seed at 0.4 / 0.6 / 0.8 / 1.0 and keep the strength with real texture but no waxiness.
 - Size: 1024 × 1024
 - Steps: 20, CFG 1.0, sampler `euler`, scheduler `simple`, FLUX guidance 3.5
 - Seed: fixed at 42, so strength changes are the only variable while testing
-- Starter prompt: close-up portrait with natural skin texture and visible pores — replace it with your own subject
+- Starter prompt: `ZANTAVIOUS, close-up portrait photograph, natural skin texture, visible pores, soft window light, detailed skin, sharp focus, photorealistic` — keep the trigger word, replace the rest with your own subject/scene
 
 ## After testing
 

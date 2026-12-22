@@ -179,7 +179,7 @@
         "Node name for S&R": "CLIPTextEncode"
       },
       "widgets_values": [
-        "close-up portrait photograph, natural skin texture, visible pores, soft window light, detailed skin, sharp focus, photorealistic"
+        "ZANTAVIOUS, close-up portrait photograph, natural skin texture, visible pores, soft window light, detailed skin, sharp focus, photorealistic"
       ],
       "title": "Prompt"
     },
@@ -440,7 +440,7 @@
         "Node name for S&R": "Note"
       },
       "widgets_values": [
-        "FLUX.1 + sirio_skin_tex_v1 starter\n\nModels needed in ComfyUI:\n- models/diffusion_models/flux1-dev.safetensors\n- models/text_encoders/clip_l.safetensors\n- models/text_encoders/t5xxl_fp16.safetensors (or an fp8 T5 if VRAM is tight - change it in DualCLIPLoader)\n- models/vae/ae.safetensors\n- models/loras/sirio_skin_tex_v1.safetensors\n\nLoRA strength starts at 0.7. No trigger word or recommended strength was stored in the LoRA file, so test the same seed at 0.4 / 0.6 / 0.8 / 1.0 and keep the one with real texture but no waxiness.\nSeed is fixed at 42 so strength changes are the only variable."
+        "FLUX.1 + sirio_skin_tex_v1 starter\n\nModels needed in ComfyUI:\n- models/diffusion_models/flux1-dev.safetensors\n- models/text_encoders/clip_l.safetensors\n- models/text_encoders/t5xxl_fp16.safetensors (or an fp8 T5 if VRAM is tight - change it in DualCLIPLoader)\n- models/vae/ae.safetensors\n- models/loras/sirio_skin_tex_v1.safetensors\n\nTrigger word: ZANTAVIOUS (keep it at the start of the prompt). LoRA strength starts at 0.7. No recommended strength was stored in the LoRA file, so test the same seed at 0.4 / 0.6 / 0.8 / 1.0 and keep the one with real texture but no waxiness.\nSeed is fixed at 42 so strength changes are the only variable."
       ],
       "title": "Read me"
     }
